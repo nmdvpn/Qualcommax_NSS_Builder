@@ -1,0 +1,38 @@
+{
+ "latest": "ppe-nss-20261204T014312Z-47245814031",
+ "releases": [
+  {
+   "tag": "ppe-nss-20261204T014312Z-47245814031",
+   "time": 1796366818,
+   "groups": [
+    "ipq60xx-1g",
+    "ipq60xx-512m",
+    "ipq807x-1g",
+    "ipq807x-256m",
+    "ipq807x-512m",
+    "ipq807x-6m-kernel",
+    "xiaomi_ax3600"
+   ]
+  }
+ ],
+ "flavours": {
+  "ppe-nss": {
+   "latest": "ppe-nss-20261204T014312Z-47245814031",
+   "releases": [
+    {
+     "tag": "ppe-nss-20261204T014312Z-47245814031",
+     "time": 1796366818,
+     "groups": [
+      "ipq60xx-1g",
+      "ipq60xx-512m",
+      "ipq807x-1g",
+      "ipq807x-256m",
+      "ipq807x-512m",
+      "ipq807x-6m-kernel",
+      "xiaomi_ax3600"
+     ]
+    }
+   ]
+  }
+ }
+}
